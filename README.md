@@ -2,6 +2,8 @@
 
 An MQL5 script for MetaTrader 5 that works out the lot size for a trade from where you drop it on the chart. Drop it at your stop-loss price and it tells you how many lots risk the share of the account you chose. It never places an order.
 
+Also on the MQL5 Code Base: https://www.mql5.com/en/code/80877
+
 ## Install
 
 1. Copy `RiskLotDrop.mq5` into `MQL5\Scripts\` (File > Open Data Folder in MetaTrader 5).

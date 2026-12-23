@@ -4,6 +4,8 @@ An MQL5 script for MetaTrader 5 that works out the lot size for a trade from whe
 
 Also on the MQL5 Code Base: https://www.mql5.com/en/code/80877
 
+There is also a paid panel version, [RiskLotDrop Pro](https://www.mql5.com/en/market/product/220250). It sizes the lot from a stop line you drag on the chart, sends the order after you confirm it, and can manage the exit with a partial close, break-even and a trailing stop.
+
 ## Install
 
 1. Copy `RiskLotDrop.mq5` into `MQL5\Scripts\` (File > Open Data Folder in MetaTrader 5).
